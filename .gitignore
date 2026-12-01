@@ -1,0 +1,22 @@
+
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Variables d'environnement et secrets
+.env
+.env.*
+
+# Base de données locale SQLite
+db.sqlite3
+
+# Fichiers temporaires de VS Code
+.vscode/
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
