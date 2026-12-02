@@ -29,3 +29,31 @@ J'ai aussi appris à utiliser Git pour enregistrer les différentes étapes du d
 ## Prochaines étapes
 
 La prochaine étape sera de commencer le développement des fonctionnalités principales de StudyPlan, notamment la gestion des comptes étudiants et l'enregistrement des cours et des évaluations.
+
+## Réflexion sur les choix du projet
+
+### Qui sont les utilisateurs et quel problème résolvons-nous?
+
+StudyPlan s'adresse principalement aux étudiants du cégep et de l'université. Pendant une session, ils doivent gérer plusieurs cours, travaux et examens, parfois avec des échéances rapprochées. Il peut être difficile de savoir par quoi commencer et de répartir efficacement son temps d'étude.
+
+L'objectif de StudyPlan est de faciliter cette organisation en proposant un calendrier qui tient compte des échéances et des disponibilités de l'étudiant. L'application pourra suggérer automatiquement des périodes d'étude afin d'éviter que tout le travail s'accumule à la dernière minute.
+
+### Quels sont les premiers choix techniques?
+
+J'ai choisi Python comme langage de programmation et Django comme framework pour développer l'application web. Django offre plusieurs fonctionnalités intégrées, notamment la gestion des utilisateurs, les bases de données et les tests automatisés. Cela me permet de me concentrer davantage sur les fonctionnalités propres à StudyPlan.
+
+Pour le moment, j'utilise SQLite comme base de données locale et GitHub pour conserver le code et suivre les modifications. GitHub Actions permet également d'exécuter automatiquement les tests.
+
+L'hébergement de l'application n'est pas encore choisi. Pour l'instant, elle fonctionne uniquement sur mon ordinateur.
+
+### Quelles alternatives ont été considérées?
+
+D'autres possibilités seraient d'utiliser Flask ou FastAPI pour développer le backend. Ces frameworks pourraient convenir, mais ils demanderaient de mettre en place séparément certaines fonctionnalités que Django fournit déjà.
+
+Pour la base de données, PostgreSQL pourrait être envisagé lorsque l'application sera déployée. SQLite est toutefois suffisant pour commencer le développement et effectuer les premiers tests.
+
+### Qu'est-ce qui est encore incertain?
+
+Plusieurs éléments restent à déterminer, notamment la façon dont l'application générera automatiquement les périodes d'étude. Il faudra définir les règles de planification en fonction des échéances, des disponibilités et de la charge de travail.
+
+Je devrai également déterminer comment présenter le calendrier pour qu'il soit simple à utiliser et choisir une solution d'hébergement adaptée au projet. Ces décisions seront prises progressivement pendant les prochains jalons.
